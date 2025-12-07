@@ -11,27 +11,23 @@ const Hero = () => {
   const [strategyCallOpen, setStrategyCallOpen] = useState(false);
   const [assessmentOpen, setAssessmentOpen] = useState(false);
 
+  // Only this word — permanent typing
+  const words = [" Career-Ready Projects "];
+  const [text, setText] = useState("");
+  const [subIndex, setSubIndex] = useState(0);
 
+  useEffect(() => {
+    const currentWord = words[0];
 
+    if (subIndex === currentWord.length) return; // stop typing when done
 
-// Only this word — permanent typing
-const words = [" Career-Ready Projects "];
-const [text, setText] = useState("");
-const [subIndex, setSubIndex] = useState(0);
+    const timeout = setTimeout(() => {
+      setText(currentWord.substring(0, subIndex + 1));
+      setSubIndex((prev) => prev + 1);
+    }, 100); // typing speed
 
-useEffect(() => {
-  const currentWord = words[0];
-
-  if (subIndex === currentWord.length) return; // stop typing when done
-
-  const timeout = setTimeout(() => {
-    setText(currentWord.substring(0, subIndex + 1));
-    setSubIndex((prev) => prev + 1);
-  }, 100); // typing speed
-
-  return () => clearTimeout(timeout);
-}, [subIndex]);
-
+    return () => clearTimeout(timeout);
+  }, [subIndex]);
 
   return (
     <>
@@ -66,17 +62,15 @@ useEffect(() => {
             </div>
 
             {/* Main Heading */}
-           <h1
-  id="hero-heading"
-  className="text-4xl md:text-6xl lg:text-7xl font-extrabold mb-8 leading-tight animate-slideUp delay-200 drop-shadow-2xl"
->
-  Turn Your Coursework into
-  <span className="text-accent max-w-20">{text}</span>
-  <span className="animate-pulse">|</span>
-  & Land a Job in Germany
-</h1>
-
-           
+            <h1
+              id="hero-heading"
+              className="text-4xl md:text-6xl lg:text-7xl font-extrabold mb-8 leading-tight animate-slideUp delay-200 drop-shadow-2xl"
+            >
+              Turn Your Coursework into
+              <span className="text-accent max-w-20">{text}</span>
+              {/* Cursor removed */}
+              & Land a Job in Germany
+            </h1>
 
             {/* Subheading */}
             <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto mb-10 leading-relaxed animate-slideUp delay-300">
@@ -172,3 +166,4 @@ useEffect(() => {
 };
 
 export default Hero;
+
