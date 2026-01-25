@@ -75,10 +75,10 @@
 //                 <div>
 //                   <h4 className="font-semibold text-foreground mb-2">Email</h4>
 //                   <a 
-//                     href="mailto:careerleap.de@gmail.com"
+//                     href="mailto:info@career-leap.academy"
 //                     className="text-primary hover:text-primary-dark animated-underline"
 //                   >
-//                     careerleap.de@gmail.com
+//                     info@career-leap.academy
 //                   </a>
 //                 </div>
                 
@@ -182,7 +182,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import supabase from "@/config/supabaseclient";
-import emailjs from "emailjs-com";
+import emailjs from "@emailjs/browser";
 
 const Contact = () => {
   console.log("serviceId")
@@ -284,10 +284,10 @@ const Contact = () => {
                 <div>
                   <h4 className="font-semibold text-foreground mb-2">Email</h4>
                   <a
-                    href="mailto:careerleap.de@gmail.com"
+                    href="mailto:info@career-leap.academy"
                     className="text-primary hover:text-primary-dark animated-underline"
                   >
-                    careerleap.de@gmail.com
+                    info@career-leap.academy
                   </a>
                 </div>
 

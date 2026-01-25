@@ -83,11 +83,11 @@ const FAQ = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a 
-                  href="mailto:careerleap.de@gmail.com"
+                  href="mailto:info@career-leap.academy"
                   className="text-primary hover:text-primary-dark font-medium transition-colors"
-                  aria-label="Email us at careerleap.de@gmail.com"
+                  aria-label="Email us at info@career-leap.academy"
                 >
-                  📧 careerleap.de@gmail.com
+                  📧 info@career-leap.academy
                 </a>
                 <span className="hidden sm:block text-muted-foreground" aria-hidden="true">•</span>
                 <a 

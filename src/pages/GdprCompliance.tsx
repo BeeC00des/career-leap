@@ -184,7 +184,7 @@ const GdprCompliance = () => {
             <div className="mt-4 p-4 bg-muted rounded-lg">
               <p className="font-medium">Data Protection Officer</p>
               <p className="text-muted-foreground">CareerLeap</p>
-              <p className="text-muted-foreground">Email: careerleap.de@gmail.com</p>
+              <p className="text-muted-foreground">Email: info@career-leap.academy</p>
               <p className="text-muted-foreground mt-2 text-sm">
                 You also have the right to lodge a complaint with your local supervisory authority if you believe we have not complied with GDPR.
               </p>

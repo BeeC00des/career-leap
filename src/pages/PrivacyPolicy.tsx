@@ -136,7 +136,7 @@ const PrivacyPolicy = () => {
             </p>
             <div className="mt-4 p-4 bg-muted rounded-lg">
               <p className="font-medium">CareerLeap</p>
-              <p className="text-muted-foreground">Email: careerleap.de@gmail.com</p>
+              <p className="text-muted-foreground">Email: info@career-leap.academy</p>
             </div>
           </section>
         </div>

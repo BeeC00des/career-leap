@@ -25,11 +25,11 @@ const Footer = () => {
             <p className="text-primary mb-6 text-lg font-semibold text-center">Get in Touch</p>
             <div className="grid md:grid-cols-3 gap-6">
               <a 
-                href="mailto:careerleap.de@gmail.com"
+                href="mailto:info@career-leap.academy"
                 className="flex items-center justify-center gap-2 text-primary  animated-underline font-medium transition-colors"
               >
                 <Mail className="w-5 h-5" />
-                <span>careerleap.de@gmail.com</span>
+                <span>info@career-leap.academy</span>
               </a>
               <a 
                 href="https://linkedin.com/company/careerleap"
